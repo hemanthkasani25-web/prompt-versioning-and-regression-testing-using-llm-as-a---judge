@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.env
+results/
+reports/
+models/
+data/labels_template.csv
+data/human_labels.csv
