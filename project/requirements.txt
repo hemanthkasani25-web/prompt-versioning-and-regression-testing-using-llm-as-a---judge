@@ -1,6 +1,0 @@
-google-genai
-python-dotenv
-scikit-learn
-pandas
-numpy
-joblib
